@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>덱 모음</title>
+<style>
+:root{--bg:#f6f5f1;--fg:#1b1d1c;--mut:#6a6f6c;--card:#fff;--line:#dedcd4;--ac:#1f5f4a}
+@media (prefers-color-scheme:dark){:root{--bg:#131514;--fg:#eceae4;--mut:#9aa09c;--card:#1c1f1e;--line:#2c302e;--ac:#7fd1b1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:72px 28px 96px}
+h1{font-size:40px;letter-spacing:-.02em;margin:0 0 8px}
+.count{color:var(--mut);margin:0 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:8px;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover,.card:focus-visible{border-color:var(--ac);transform:translateY(-2px);outline:none}
+.proj{font:13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ac)}
+.card h2{font-size:22px;line-height:1.35;margin:4px 0 0}
+.card p{margin:0;color:var(--mut);flex:1}
+.card time{font:13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style></head><body><main>
+<h1>덱 모음</h1>
+<p class="count">덱 1개. 방향키나 스페이스로 넘기고 H로 단축키를 봅니다.</p>
+<div class="grid">
+<a class="card" href="transformer/"><span class="proj">tech-shorts-study</span><h2>트랜스포머 동작 원리</h2><p>트랜스포머가 다음 token을 예측하는 과정을 여덟 장으로 설명</p><time>2026-12-06</time></a>
+</div>
+</main></body></html>
